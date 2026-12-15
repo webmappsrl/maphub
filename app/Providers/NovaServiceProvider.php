@@ -11,6 +11,7 @@ use App\Nova\Layer;
 use App\Nova\Media as NovaMedia;
 use App\Nova\TaxonomyActivity;
 use App\Nova\TaxonomyPoiType;
+use App\Nova\TaxonomyTerm;
 use App\Nova\TaxonomyTheme;
 use App\Nova\TaxonomyWhere;
 use App\Nova\Tile;
@@ -86,6 +87,7 @@ class NovaServiceProvider extends NovaApplicationServiceProvider
                     MenuItem::resource(TaxonomyActivity::class),
                     MenuItem::resource(TaxonomyTheme::class),
                     MenuItem::resource(TaxonomyWhere::class),
+                    MenuItem::resource(TaxonomyTerm::class),
                 ])->icon('document'),
 
                 MenuSection::make(__('Files'), [
